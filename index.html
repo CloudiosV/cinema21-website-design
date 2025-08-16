@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEMA 21 - Cloudio - X TKJ 3</title>
+</head>
+<body>
+    <header>
+
+        <div class="hijau">
+            <img src="Title-removebg-preview.png">
+            <div class="search">
+                <input type="search" placeholder="Search theater, movies..." style="font-style: italic;">
+                <img src="search.png">
+            </div>
+        </div>
+
+        <div class="putih_abu" id="myHeader">
+            <div class="list">
+                <img src="play-button.png" style="width: 20px;">
+                <p>Now Playing</p>
+            </div>
+            <div class="list">
+                <img src="bull-horn.png" style="width: 20px;">
+                <p>Upcoming</p>
+            </div>
+            <div class="list">
+                <img src="location.png" style="width: 20px;">
+                <p>Theater</p>
+            </div>
+            <div class="list">
+                <img src="favorites.png" style="width: 20px;">
+                <p>Promotions</p>
+            </div>
+            <div class="list">
+                <img src="search info.png" style="width: 20px;">
+                <p>Info 21 ↓</p>
+            </div>
+            <div class="one">
+                <img src="line.png" style="width: 50px; height: 20px;">
+            </div>
+            <div class="two">
+                <img src="IMAX-logo.png" style="width: 80px; height: 20px;">
+            </div>
+            <div class="three">
+                <img src="1200px-Logo_Dolby_Atmos.svg.png" style="width: 80px; height: 20px;">
+            </div>
+            <div>
+                <img src="m_tix_log-removebg-preview.png" style="width: 80px; height: 20px;">
+            </div>              
+        </div>
+
+        <script>
+            window.onscroll = function() {myFunction()};
+            
+            var header = document.getElementById("myHeader");
+            var sticky = header.offsetTop;
+            
+            function myFunction() {
+              if (window.pageYOffset > sticky) {
+                header.classList.add("sticky");
+              } else {
+                header.classList.remove("sticky");
+              }
+            }
+            </script>
+
+    </header>
+
+    <section>
+
+            <div class="show">
+                <img class="slides" src="Kursi Cinema.jpg">
+                <img class="slides" src="https://media.21cineplex.com/webcontent/gallery/pictures/16993507009315_925x527.jpg">
+                <img class="slides" src="https://media.21cineplex.com/webcontent/gallery/pictures/16988399886839_925x527.jpg">
+                <img class="slides" src="https://media.21cineplex.com/webcontent/gallery/pictures/169934221237262_925x527.jpg">
+            
+                <button class="kiri" onclick="plusDivs(-1)">&#10094;</button>
+                <button class="kanan" onclick="plusDivs(1)">&#10095;</button>
+                <div class="iklan">
+                    <img src="Iklan.jpg">
+                </div>
+            </div>
+
+            <script>
+            var slideIndex = 1;
+            showDivs(slideIndex);
+            
+            function plusDivs(n) {
+              showDivs(slideIndex += n);
+            }
+            
+            function showDivs(n) {
+              var i;
+              var x = document.getElementsByClassName("slides");
+              if (n > x.length) {slideIndex = 1}
+              if (n < 1) {slideIndex = x.length}
+              for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";  
+              }
+              x[slideIndex-1].style.display = "block";  
+            }
+            </script>
+
+        <br><br><br><br><br>
+
+        <div class="now">
+          <h1>Now Playing</h1>
+            <select class="country">
+                <option>AMBON</option>
+                <option>BALIKPAPAN</option>
+                <option>BANDUNG</option>
+                <option>BANJARMASIN</option>
+                <option>BATAM</option>
+                <option>BEKASI</option>
+                <option>BENGKULU</option>
+                <option>BOGOR</option>
+                <option>BONTANG</option>
+                <option>CIANJUR</option>
+                <option>CIKARANG</option>
+                <option>CILEGON</option>
+                <option>CIREBON</option>
+                <option>DENPASAR</option>
+                <option>DEPOK</option>
+                <option>DUMAI</option>
+                <option>GARUT</option>
+                <option>GORONTALO</option>
+                <option>GRESIK</option>
+                <option selected>JAKARTA</option>
+                <option>JAMBI</option>
+                <option>JAYAPURA</option>
+                <option>JEMBER</option>
+                <option>KARAWANG</option>
+                <option>KEDIRI</option>
+                <option>KENDARI</option>
+                <option>KISARAN</option>
+                <option>KUALA KAPUAS</option>
+                <option>KUPANG</option>
+                <option>LAMPUNG</option>
+                <option>MAKASSAR</option>
+                <option>MALANG</option>
+                <option>MANADO</option>
+                <option>MANOKWARI</option>
+                <option>MATARAM</option>
+                <option>MEDAN</option>
+                <option>PADANG</option>
+                <option>PALANGKARAYA</option>
+                <option>PALEMBANG</option>
+                <option>PALU</option>
+                <option>PANGKAL PINANG</option>
+                <option>PEKALONGAN</option>
+                <option>PEKANBARU</option>
+                <option>PONTIANAK</option>
+                <option>RANTAU PRAPAT</option>
+                <option>ROKAN HILIR</option>
+                <option>SAMARINDA</option>
+                <option>SEMARANG</option>
+                <option>SIDOARJO</option>
+                <option>SINGKAWANG</option>
+                <option>SOLO</option>
+                <option>SORONG</option>
+                <option>SUMEDANG</option>
+                <option>SURABAYA</option>
+                <option>TANGERANG</option>
+                <option>TANJUNG PINANG</option>
+                <option>TARAKAN</option>
+                <option>TASIKMALAYA</option>
+                <option>TERNATE</option>
+                <option>YOGYAKARTA</option>
+            </select>
+        </div>
+
+        <img src="garis.png" class="garis" style="width: 9px;">
+
+        <div class="movie-list">
+            <div class="movie">
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/1695295189873_290x426.jpg">
+                    <h1>Fear the Night</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/d17.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169347438354037_290x426.jpg">
+                    <h1>Freelance</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/d17.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169751731333765_290x426.jpg">
+                    <h1>Kultus Iblis</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/d17.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169527278765500_290x426.jpg">
+                    <h1>Pamali: Dusun Poncong</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+            </div>
+
+            <div class="movie">
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169448869271427_290x426.jpg">
+                    <h1>Saranjana: Kota Ghaib</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169685091719904_290x426.jpg">
+                    <h1>Sijjin</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/d17.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169683621225139_290x426.jpg">
+                    <h1>Budi Pekerti</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169650085734891_290x426.jpg">
+                    <h1>The Marvels (IMAX 2D)</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+            </div>
+
+            <div class="movie">
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169753897197783_290x426.jpg">
+                    <h1>The Marvels (3D)</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169753897197783_290x426.jpg">
+                    <h1>The Marvels</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169640256316846_290x426.jpg">
+                    <h1>Five Nights at Freddy's</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/16952093955719_290x426.jpg">
+                    <h1>Killers of the Flower Moon</h1>
+                    <img class="age1" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/d17.png">
+                </div>
+            </div>
+
+            <div class="movie">
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169417034165149_290x426.jpg">
+                    <h1>Indigo</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/16921900073216_290x426.jpg">
+                    <h1>The Equalizer 3</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/d17.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169891226975073_290x426.jpg">
+                    <h1>Aku Rindu</h1>
+                    <img class="age" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/su.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169806041678466_290x426.jpg">
+                    <h1>Taylor Swift: The Eras Tour</h1>
+                    <img class="age1" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+            </div>
+
+            <div class="movie">
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169624468736533_290x426.jpg">
+                    <h1>The Hunger Games: The Ballad of Songbirds and Snakes</h1>
+                    <img class="age2" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+                <div class="movie1">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169892140371968_290x426.jpg">
+                    <h1>The Hunger Games: The Ballad of Songbirds and Snakes (IMAX 2D)</h1>
+                    <img class="age2" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+            </div>
+        </div>
+
+        <div class="upcoming">
+            <h1 class="upcoming">Upcoming</h1>
+            <img src="garis.png" style="width: 9px;">
+        </div>
+        
+        <div class="up">
+            <div class="coming">
+                <div class="come">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169892140371968_290x426.jpg">
+                    <h1>The Hunger Games: The Ballad of Songbirds and Snakes (IMAX 2D)</h1>
+                    <img class="age3" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+                <div class="come">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169624468736533_290x426.jpg">
+                    <h1>The Hunger Games: The Ballad of Songbirds and Snakes</h1>
+                    <img class="age3" src="https://21cineplex.com//theme/v5/assets/img/icons/labels/r13.png">
+                </div>
+                <div class="come">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169941950262225_290x426.jpg">
+                    <h1>Napoleon (IMAX 2D)</h1>
+                </div>
+                <div class="come">
+                    <img src="https://media.21cineplex.com/webcontent/gallery/pictures/169900503369766_290x426.jpg">
+                    <h1>Napoleon</h1>
+                </div>
+            </div>
+        </div>
+
+        <div class="view">
+            <p>VIEW MORE</p>
+        </div>
+        
+    </section>
+
+    <footer>
+
+        <div class="profile">
+            <p class="baris">Profile</p>
+            <p class="baris">|</p>
+            <p class="baris">Terms of Use</p>
+            <p class="baris">|</p>
+            <p class="baris">Adversting</p>
+                <div class="icon1">
+                    <img src="instagram.png" class="iconn">
+                    <img src="facebook.png" class="iconn">
+                    <img src="twitter.png" class="iconn">
+                    <img src="youtube.png" class="iconn">           
+                </div>
+            </div>
+
+        <div class="text">
+        <p>© 1999-2012 21Cineplex.com. All materials and contents (texts, graphics, and every attributes) of 21Cineplex or 21Cineplex.com website are copyrights and trademarks of PT Nusantara Sejahtera Raya.<br>
+            Any commercial usage of the materials and contents is forbidden without prior permission from PT Nusantara Sejahtera Raya. There is no other institutions/agencies outside<br>
+            PT Nusantara Sejahtera Raya allowed to use www.21Cineplex.com (21Cineplex website) without prior permission from PT Nusantara Sejahtera Raya</p>
+        </div>
+
+    </footer>
+</body>
+</html>

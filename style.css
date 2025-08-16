@@ -1,0 +1,290 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.hijau {
+    margin-top: 100px;
+    background-color: #006563;
+    display: flex;
+    padding: 15px;
+    justify-content: space-around;
+}
+
+.hijau > img {
+    width: 250px; 
+}
+
+.hijau > .search {
+    display: flex;
+    background-color: white;
+    padding: 15px 35px 15px 5px;
+    border-radius: 100px;
+
+}
+
+.search > img {
+    width: 20px;
+    margin-left: 15px;
+    position: absolute;
+}
+
+.search > input {
+    outline: none;
+    border: none;
+    padding-right: 200px;
+    margin-left: 45px;
+}
+
+.putih_abu {
+    display: flex;
+    background-color: #f4f4f4;
+    padding: 20px;
+    flex-direction: row;
+    justify-content: center;
+    top: 0px;
+}
+
+.putih_abu > div {
+    display: flex;
+}
+
+.putih_abu > div > img {
+    margin-right: 10px;
+}
+
+.putih_abu > div > p {
+    color: #006563;
+    margin-right: 30px;
+}
+
+.putih_abu > .one {
+    margin-left: 60px;
+    margin-right: 20px;
+}
+
+.putih_abu > .two, .three {
+    margin-right: 90px;
+}
+
+.sticky {
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.show {
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    margin-left: 335px;
+}
+
+.show > .kiri, .kanan {
+    border-style: none;
+    font-size: 50px;
+    color: white;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.show > .kiri:hover, .kanan:hover{
+    color: #006563 !important;
+}
+
+.show > .kiri {
+    margin-left: -925px;
+    margin-top: 220px;
+    height: 100px;
+}
+
+.show > .kanan {
+    margin-left: 850px;
+    margin-top: 220px;
+    height: 100px;
+}
+
+.iklan {
+    margin-left: 110px;
+    margin-top: 50px;
+}
+.now {
+    display: flex;
+    margin-bottom: 75px;
+}
+
+.now > h1 {
+    letter-spacing: 1px;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 2px;
+    padding-bottom: 6px;
+    padding-left: 35px;
+    padding-right: 35px;
+    color: white;
+    background-color: #006563;
+    margin-left: 335px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.country {
+    display: flex;
+    position: relative;
+    border: 0;
+    outline: none;
+    background-color: #e6e7e8;
+    color: #016563;
+    font-size: 20px;
+}
+
+.garis {
+    position: absolute;
+    margin-left: 330px;
+    top: 868px;
+}
+
+.movie-list {
+    display: flex;
+    flex-direction: column;
+    margin-left: 325px;
+}
+
+.movie-list > .movie {
+    display: flex;
+    flex-direction: row;
+}
+
+.movie > .movie1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    width: 275px;
+}
+
+.movie1 > img {
+    margin-bottom: 20px;
+}
+
+.movie1 > h1 {
+    text-align: center;
+}
+
+.movie1 > .age {
+    margin-top: 70px;
+}
+
+.movie1 > .age1 {
+    margin-top: 43px;
+}
+
+.movie1 > .age2 {
+    margin-top: 15px;
+    margin-bottom: 120px;
+}
+
+.upcoming {
+    display: flex;
+    margin-bottom: 75px;
+}
+
+.upcoming > h1 {
+    letter-spacing: 1px;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 2px;
+    padding-bottom: 6px;
+    padding-left: 35px;
+    padding-right: 35px;
+    color: white;
+    background-color: #006563;
+    margin-left: 335px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.upcoming > img {
+    position: absolute;
+    margin-left: 330px;
+    top: 4142px;
+}
+
+.up {
+    display: flex;
+    margin-left: 325px;
+    margin-bottom: 50px;
+}
+
+.up > .coming {
+    display: flex;
+    flex-direction: row;
+}
+
+.coming > .come {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    width: 275px;
+}
+
+.come > img {
+    margin-bottom: 20px;
+}
+
+.come > h1 {
+    text-align: center;
+}
+
+.come > .age3 {
+    margin-top: 15px;
+}
+
+.view {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 200px;
+}
+
+.view > p {
+    font-size: 15px;
+    color: white;
+    background-color: #006563;
+    padding: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #006563;
+    padding: 20px;
+}
+
+.profile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
+  
+.baris{
+    color: white;
+    margin-right: 12px;
+}
+
+.icon1{
+    margin-left: 720px;
+}
+
+.iconn{
+  height: 45px;
+  margin-top: 10px;
+}
+  
+.text{
+    text-align: left;
+    margin-left: 307px;
+    color: rgba(255, 255, 255, 0.418);
+    font-size: 15px;
+    margin-bottom: 30px;
+}
